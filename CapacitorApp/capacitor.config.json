@@ -1,0 +1,31 @@
+{
+  "appId": "com.mysalon.app",
+  "appName": "Salon App",
+  "webDir": "../frontend/dist",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "App": {
+      "handleBackButton": true
+    },
+    "PushNotifications": {
+      "presentationOptions": ["badge", "sound", "alert"],
+      "smallIcon": "ic_stat_notify",
+      "iconColor": "#E91E63"
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_notify",
+      "iconColor": "#E91E63",
+      "largeIcon": "ic_stat_notify_large",
+      "sound": "ping.aiff"
+    },
+   "SplashScreen": {
+  "launchShowDuration": 0,
+  "launchAutoHide": false,
+  "backgroundColor": "#E91E63",
+  "androidSplashResourceName": "splash",
+  "androidScaleType": "CENTER_CROP",
+  "splashFullScreen": true,
+  "splashImmersive": true
+  }
+  }
+}
